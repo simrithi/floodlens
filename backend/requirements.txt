@@ -8,25 +8,25 @@
 # Exact versions used in development: requirements.lock.txt
 
 # Deep learning runtime
-torch>=2.7
-torchvision>=0.22
+torch>=2.16.0
+torchvision>=0.29.2
 
 # Models
-ultralytics>=8.3        # YOLO pothole segmentation
-transformers>=4.45      # SegFormer (road/sidewalk) and Depth Anything V2
+ultralytics>=8.4.265        # YOLO pothole segmentation
+transformers>=5.27.1      # SegFormer (road/sidewalk) and Depth Anything V2
 huggingface_hub>=0.25   # model weight downloads
 
 # Imaging and numerics
-numpy>=1.26
+numpy>=2.6.0
 pillow>=10.4
-opencv-python-headless>=4.10
+opencv-python-headless>=5.1.0.95
 
 # Geo data
 rasterio>=1.4           # Copernicus DEM (GeoTIFF) sampling
 requests>=2.32          # Open-Meteo rainfall history, KartaView API
-mapbox-vector-tile>=2.1 # OSM roads and waterways from CARTO vector tiles
+mapbox-vector-tile>=2.3.0 # OSM roads and waterways from CARTO vector tiles
 pysheds>=0.5            # depressions, flow accumulation on the bare-earth DEM
 scipy>=1.11             # nearest-drain search (KD-tree)
 
 # Utilities
-tqdm>=4.66
+tqdm>=4.70.2
